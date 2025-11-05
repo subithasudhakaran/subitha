@@ -1,40 +1,192 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>basic tags</title>
-</head>
-<body bgcolor="skyblue">
-<h2><b><center><u>MES COLLEGE OF ENGINEERING</u></center></b></h2>
-<p><i>The first self-finsancing college in kerala.Founded in 1970.MES College of Engineering (MESCE) is a private engineering college based in Kuttippuram, Malappuram. It is Kerala's first self-financing engineering college, with a campus that extends for more than a mile (1.6 km) alongside the Bharathappuzha River. It was founded in 1994 as a minority-serving institution.
-The college admits students from all backgrounds.</i></p>
-For more details
-<a href="https://www.mesce.ac.in"> click</a><br>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subitha | Python Developer Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
 
-<ul type="square">
-<li>SE</li>
-<li>DS</li>
-<li>MATHS</li>
-<li>infromation security</li>
-</ul>
-<ol type="numbers">
-<li>Cyber Security</li>
-<li>DBMS</li>
-<li>OS</li></ol>
-<table border="2">
-<th>HOUSE NO</th>
-<th>PHONE NO</th>
-<th>PLACE</th></tr>
-<tr>
-<td>101</td>
-<td>9100000</td>
-<td>Tvm</td></tr>
-<tr>
-<td>102</td>
-<td>9800000</td>
-<td>alappuzha</td></tr></table>
-<dl><u>INTRODUCTION</u></dl>
-<dd>Hey i am Anu</dd>
-<dd>Coming from tvm</dd>
+    body {
+      background-color: #f9fafc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #24292e;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #c9d1d9;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #24292e;
+      border-bottom: 2px solid #007bff;
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding-bottom: 0.3rem;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    ul {
+      list-style-type: none;
+    }
+
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info p {
+      margin: 0.3rem 0;
+    }
+
+    .skills-list,
+    .projects-list {
+      padding-left: 1rem;
+    }
+
+    .project {
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #24292e;
+      color: #fff;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .container {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Subitha</h1>
+    <p>Python Developer | MERN Stack Enthusiast</p>
+  </header>
+
+  <div class="container">
+    <section class="section contact-info">
+      <h2>Contact</h2>
+      <p><strong>Location:</strong> [Your City, Country]</p>
+      <p><strong>Email:</strong> [your.email@example.com]</p>
+      <p><strong>Phone:</strong> [Your Contact Number]</p>
+      <p><strong>LinkedIn/GitHub:</strong> <a href="#">[Add your profile links]</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Profile Summary</h2>
+      <p>
+        Passionate and detail-oriented <strong>Python Developer</strong> with 2 years of
+        experience designing and deploying scalable web applications.
+        Proficient in backend development using Python frameworks and skilled in
+        building full-stack apps with the <strong>MERN stack</strong>.
+        Dedicated to writing clean, efficient, and maintainable code.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Languages:</strong> Python, JavaScript, HTML, CSS</li>
+        <li><strong>Frameworks:</strong> Django, Flask, React.js, Express.js, Node.js</li>
+        <li><strong>Databases:</strong> MongoDB, MySQL, PostgreSQL</li>
+        <li><strong>Tools:</strong> Git, GitHub, VS Code, Postman, Docker</li>
+        <li><strong>Other:</strong> RESTful APIs, Frontend Design, Agile Development</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Professional Experience</h2>
+      <p><strong>Software Developer — [IT Company Name]</strong></p>
+      <p><em>January 2023 – Present</em></p>
+      <ul>
+        <li>Worked as a Python Developer focusing on backend logic and API development.</li>
+        <li>Collaborated with teams to build responsive and dynamic web applications.</li>
+        <li>Integrated RESTful APIs and handled data management with MongoDB and MySQL.</li>
+        <li>Contributed to frontend development using React.js for interactive UI components.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <div class="project">
+        <p><strong>Task Management System</strong></p>
+        <p><em>Tech Stack:</em> Python (Flask), MongoDB, React.js, Node.js</p>
+        <ul class="projects-list">
+          <li>Developed a full-stack web app for managing daily tasks efficiently.</li>
+          <li>Implemented authentication, CRUD operations, and real-time updates.</li>
+          <li>Designed a responsive interface with React.js and integrated backend APIs.</li>
+        </ul>
+        <p>🔗 <a href="#">View Project</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <p><strong>Bachelor’s Degree in Computer Science</strong></p>
+      <p>[Your University Name] — [Year of Graduation]</p>
+    </section>
+
+    <section class="section">
+      <h2>Personal Qualities</h2>
+      <ul>
+        <li>Strong analytical and debugging skills</li>
+        <li>Excellent teamwork and communication</li>
+        <li>Fast learner with a passion for new technologies</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Subitha | Python Developer Portfolio
+  </footer>
 </body>
 </html>
-
-
